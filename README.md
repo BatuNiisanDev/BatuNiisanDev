@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="50" alt="twitch logo"  />
   </a>
   <a href="https://discord.gg/6vqMzDZG5W" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Sky%20Island&logo=[discord](https://cdn.discordapp.com/attachments/918498999474991155/1514163458570981427/e2f2a20f2b85d2ee1eea0fd60a4a5042.png?ex=6b0dc8dc&is=6b0c775c&hm=cb62b96bbdf013ddd3559915f92b3f2c0a1a7381abf65b5132391f4df34cc4cf&)&label=&color=DD8FFF&logoColor=white&labelColor=&style=for-the-badge" height="50" alt="discord logo"  />
+    <img src="https://img.shields.io/static/v1?message=Sky%20Island&logo=discord&label=&color=DD8FFF&logoColor=white&labelColor=&style=for-the-badge" height="50" alt="discord logo"  />
   </a>
 </div>
 
