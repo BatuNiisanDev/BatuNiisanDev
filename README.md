@@ -18,7 +18,7 @@
 </div>
 
 ###
-
+<p align="center">
 ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31j2jz5jfsvozcw7g6fyzyzgwlui&count=6&logo=0&username=off)
-
+</p>
 ###
