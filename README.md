@@ -17,10 +17,9 @@
   <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
 </div>
 
-###
 <div data-importer="music" align="center">
 <a href="https://open.spotify.com/user/31j2jz5jfsvozcw7g6fyzyzgwlui">
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31j2jz5jfsvozcw7g6fyzyzgwlui&amp;count=6&amp;width=430&amp;logo=0&amp;username=off" alt="Spotify recently played" width="430" />
 </a>
 </div>
-###
+
