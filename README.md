@@ -34,5 +34,5 @@
 ###
 
 <a href="https://open.spotify.com/user/31j2jz5jfsvozcw7g6fyzyzgwlui">
-  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31j2jz5jfsvozcw7g6fyzyzgwlui&amp;count=6&amp;width=700&amp;logo=0&amp;username=off" alt="Spotify recently played" width="800" />
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31j2jz5jfsvozcw7g6fyzyzgwlui&amp;count=6&amp;width=700&amp;logo=0&amp;username=off" alt="Spotify recently played" width="850" />
 </a>
