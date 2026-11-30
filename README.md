@@ -7,7 +7,7 @@
 
 ###
 
-<img data-importer="image" align="right" height="150" src="https://avatars.fastly.steamstatic.com/04f8b9eb38788e8727edb120f31d90dec3a3b533_full.jpg"  />
+<img data-importer="image" align="right" height="100" src="https://avatars.fastly.steamstatic.com/04f8b9eb38788e8727edb120f31d90dec3a3b533_full.jpg"  />
 
 ###
 
