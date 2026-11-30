@@ -1,15 +1,23 @@
 
+<h4 data-importer="text" align="left">About me</h4>
+
+###
+
+<p data-importer="text" align="left">Hello!! i'm BatuNiisan, i'm just a hobbyist, an ordinary people who loves making things (or not) but anyway welcome to my page!</p>
+
+###
+
+<img data-importer="image" align="right" height="180" src="https://avatars.fastly.steamstatic.com/04f8b9eb38788e8727edb120f31d90dec3a3b533_full.jpg"  />
+
 ###
 
 <div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://count.getloli.com/@:BatuNiisanDev?theme=original-new&padding=7&scale=1&align=top&pixelated=1&darkmode=auto"  />
+  <img data-importer="profile-views" src="https://count.getloli.com/@:BatuNiisanDev?theme=original-new&padding=7&offset=2&scale=1&align=top&pixelated=1&darkmode=auto"  />
 </div>
 
 ###
 
-<img data-importer="image" align="right" height="150" src="https://avatars.fastly.steamstatic.com/04f8b9eb38788e8727edb120f31d90dec3a3b533_full.jpg"  />
-
-###
+<br clear="both">
 
 <div data-importer="socials" align="center">
   <a href="https://www.youtube.com/@iwntmywdvsh" target="_blank">
@@ -24,6 +32,7 @@
 </div>
 
 ###
+
 <a href="https://open.spotify.com/user/31j2jz5jfsvozcw7g6fyzyzgwlui">
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31j2jz5jfsvozcw7g6fyzyzgwlui&amp;count=6&amp;width=700&amp;logo=0&amp;username=off" alt="Spotify recently played" width="700" />
 </a>
