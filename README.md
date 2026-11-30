@@ -19,10 +19,6 @@
 
 ###
 
-<div data-importer="music" align="center">
-  <a href="https://open.spotify.com/user/BatuNiisan">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=BatuNiisan&count=5&unique=false" alt="Spotify recently played"  />
-  </a>
-</div>
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31j2jz5jfsvozcw7g6fyzyzgwlui&count=6&logo=0&username=off)
 
 ###
